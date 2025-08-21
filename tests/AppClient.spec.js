@@ -118,7 +118,7 @@ test("Calendar validations",async({page})=>
  
  
 
-test.only("Handel UI",async({page})=>
+test("Handel UI",async({page})=>
 {
     await page.pause();
     await page.goto("https://rahulshettyacademy.com/AutomationPractice/");
