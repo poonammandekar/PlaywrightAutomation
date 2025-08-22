@@ -1,5 +1,5 @@
 const {test, expect, request} = require('@playwright/test');
-const {APiUtils} = require('../utils/APiUtils');
+const {APiUtils} = require('./Utils/APiUtils');
 const loginPayLoad = {userEmail:"poonamsatpute02@gmail.com",userPassword:"Mynaukari1!"};
 const orderPayLoad = {orders:[{country:"Cuba",productOrderedId:"67a8dde5c0d3e6622a297cc8"}]};
  
@@ -15,7 +15,7 @@ test.beforeAll( async()=>
  
  
 //create order is success
-test.only('@API Place the order', async ({page})=>
+test('@API Place the order', async ({page})=>
 { 
     await page.addInitScript(value => {
  
